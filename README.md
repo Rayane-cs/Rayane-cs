@@ -148,16 +148,16 @@ contact: kessoularayaneayoub@gmail.com
   </a>
 </p>
 
-<!-- ==================== CONTRIBUTION SNAKE ==================== -->
+<!-- ==================== CONTRIBUTION BUILDINGS (3D CITY) ==================== -->
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" />
 
-## 🐍 Contribution Snake
+## 🏙️ Contribution City (3D Buildings)
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rayane-cs/Rayane-cs/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rayane-cs/Rayane-cs/output/github-contribution-grid-snake.svg" />
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Rayane-cs/Rayane-cs/output/github-contribution-grid-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
+    <img alt="3D Contribution Buildings Graph" src="./profile-3d-contrib/profile-night-view.svg" width="100%" />
   </picture>
 </p>
 
